@@ -27,33 +27,4 @@
       "description": "Cool18 情色靓影精华区图集"
     }
   ]
-}{
-  "name": "HentaiPark 第三方站点（个人）",
-  "apiVersion": 2,
-  "sources": [
-    {
-      "key": "cup2d",
-      "name": "Cup2D",
-      "version": "0.1.0",
-      "minAppVersion": "0.15.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "a7f3d2.js",
-      "apiVersion": 2,
-      "sha256": "b016ce36a95c07ff25d8ed3ffb516215dd5d7369c65976ec3dc18e273d965ee9",
-      "description": "Cup2D 公开图集（自动跳过密码保护帖）"
-    },
-    {
-      "key": "cool18_gold",
-      "name": "Cool18 情色靓影",
-      "version": "0.1.0",
-      "minAppVersion": "0.15.6",
-      "type": "comic",
-      "category": "gallery",
-      "file": "b9e4c1.js",
-      "apiVersion": 2,
-      "sha256": "c33c35c3fdcd9041ecdef265baad1bc73db1fb8322f98b18ecdb93f919ac7ede",
-      "description": "Cool18 情色靓影精华区图集"
-    }
-  ]
 }
