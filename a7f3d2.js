@@ -89,7 +89,7 @@
   Park.register({
     key: 'cup2d',
     name: 'Cup2D',
-    version: '0.1.0',
+    version: '0.2.0',
     minAppVersion: '0.15.6',
     type: 'comic',
     category: 'gallery',
@@ -110,7 +110,7 @@
       return { items: res.items, page: p, hasNext: res.hasNext };
     },
 
-    async search(keyword, { page = 1 } = {}) {
+    async search({ keyword, page = 1 } = {}) {
       const p = Math.max(1, Number(page) || 1);
       const q = encodeURIComponent(String(keyword || '').trim());
       const url = p === 1 ? `${BASE}/?s=${q}` : `${BASE}/page/${p}/?s=${q}`;
